@@ -1,6 +1,5 @@
-import DetalleUsuarioScreen from "../../usuario/screens/DetalleUsuarioScreen"
+import DetalleUsuarioScreen from "../../screens/DetalleUsuarioScreen"
 
 export default function detalle(){
-    return <DetalleUsuarioScreen/>
-
+  return <DetalleUsuarioScreen/>
 }
